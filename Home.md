@@ -1,2 +1,14 @@
-Welcome to the Micahcraft-Datapack wiki!
-![](https://raw.githubusercontent.com/Micalobia/micahcraft-wiki-images/stable/Cheesy_Pizza_Poster_(placed).png?token=GHSAT0AAAAAACEOLTY3PNZ4X3HBZ5WFXIU2ZFD4KYQ)
+# Welcome to the Micahcraft Wiki! There are a lot of recipes and features packed in, so be sure to skim through and see all you can do!
+
+[Commands]()<br/>
+[Loot Tables]()<br/>
+[Recipes]()
+- [Woodcutter]()
+- [Stonecutter Variants]()
+- [Redstone Things]()
+- [Minecarts]()
+- [Dirt Paths]()
+- [Breakdowns]()
+- [Recolors]()
+- [Shapeless]()
+- [Miscellaneous]()
