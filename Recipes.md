@@ -1,4 +1,4 @@
-## Woodcutter
+# Woodcutter
 You can put planks and logs into the stonecutter, which gets the following:
 - Planks
 - Slabs
