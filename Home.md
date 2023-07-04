@@ -1,1 +1,2 @@
 Welcome to the Micahcraft-Datapack wiki!
+![](https://raw.githubusercontent.com/Micalobia/micahcraft-wiki-images/stable/Cheesy_Pizza_Poster_(placed).png?token=GHSAT0AAAAAACEOLTY3PNZ4X3HBZ5WFXIU2ZFD4KYQ)
