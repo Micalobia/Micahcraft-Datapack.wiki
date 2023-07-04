@@ -52,3 +52,4 @@ A few recipes became shapeless so that you don't need a crafting table to make t
 - Coal Blocks can be crafted from Charcoal
 - Enchanted Golden Apples can be crafted using Gold Blocks, before that recipe was removed
 - Soul Lanterns and Torches can be crafted by adding Soul Soil or Soul Sand to their regular variants
+- Bamboo Mosaic can be used as a plank
