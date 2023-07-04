@@ -4,7 +4,7 @@ You can put planks and logs into the stonecutter, which gets the following:
 - Slabs
 - Stairs (saves planks)
 - Stripped Logs/Wood
-- Boats (from Wood, not Logs)
+- Boats
 - Fences (from Wood, not Logs)
 - Fence Gates
 - Trapdoor (saves planks)
