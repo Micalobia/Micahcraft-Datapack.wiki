@@ -1,4 +1,3 @@
-# Commands
 All commands added in the datapack are through the `/trigger` command
 
 ### SeeHelp
