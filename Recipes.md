@@ -33,8 +33,8 @@ Bamboo needs its own category, as its ratios are halved when compared to the oth
 - 2 Plank/Mosaic Stairs
 - Bamboo Trapdoors
 - 4 Sticks
-- or Stripped Bamboo Blocks
-NOTE: While you were busy stripping that bamboo, we were busy making it able to craft into everything that a normal bamboo block can, so technically, you *can* re-strip bamboo thanks to the Breakdown Feature that will be touched on later in this wiki. (Link the word Breakdown to the wiki page regarding it.)
+- or Stripped Bamboo Blocks  
+NOTE: While you were busy stripping that bamboo, we were busy making it able to craft into everything that a normal bamboo block can, so technically, you *can* re-strip bamboo thanks to the [Breakdown](https://github.com/Micalobia/Micahcraft-Datapack/wiki/Recipes#breakdowns) Feature that will be touched on later in this wiki.
 # Stonecutter Variants
 Everything that goes into a stonecutter in vanilla can be crafted back into its base material.<br/>
 For example, you can turn Stone Bricks into Chiseled stone bricks and not just Stone, or turn it back to Stone.
