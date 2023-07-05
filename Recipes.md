@@ -13,7 +13,7 @@ blocks, in the same logic as stone blocks in terms of mild resource and time sav
 - Trapdoors
 - Stripped Logs
 - Boats
-- Sticks
+- Sticks  
 NOTE: Stripping a log makes it impossible to unstrip, obviously. You will have to live with the guilt of what you did to that log forever.
 ## 
 # Stonecutter Variants
