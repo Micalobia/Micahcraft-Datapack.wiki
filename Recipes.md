@@ -1,8 +1,9 @@
 # Woodcutter
+***
 You can now put wood, logs, and planks into the stonecutter.  
 This allows for a conventient and vanilla-flavored process to craft wood  
 blocks, in the same logic as stone blocks in terms of mild resource and time saving.
-***
+
 
 ## Logs
  All Logs and Stripped Logs can be put into the stone cutter to produce: (include a cycling gif of all logs at the bottom)  
@@ -38,12 +39,14 @@ Bamboo needs its own category, as its ratios are halved when compared to the oth
   
 
 # Stonecutter Variants
+***
 
 The Variants feature allows for all blocks that feature a stair or slab version of itself to be made in the stone cutter.  
 This feature also allows for most blacks to be crafted into their orignial component, such as stone into stone bricks, and vice versa.  
 This does not include wood types.
 
 # Redstone Things and Minecarts
+***
 There are additional recipes for dispensers, repeaters, and minecarts to make bulk crafting easier, and/or to skip steps that aren't necessary.
 # Dirt Paths
 You can craft Dirt Paths from any grass block, as well as any dirt block (or x8) and a seed of any kind. Dirt blocks include mud, rooted mud, and moss blocks.
