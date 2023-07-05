@@ -1,16 +1,7 @@
 # Woodcutter
-You can put planks and logs into the stonecutter, which gets the following:
-- Planks
-- Slabs
-- Stairs (saves planks)
-- Stripped Logs/Wood
-- Boats
-- Fences (from Wood, not Logs)
-- Fence Gates
-- Trapdoor (saves planks)
-- Sticks
-- Crafting Tables
-- Mosaic Bamboo
+You can put planks, logs, and wood into the stonecutter, which gets the following:
+##Logs
+ All Logs can be put into 
 # Stonecutter Variants
 Everything that goes into a stonecutter in vanilla can be crafted back into its base material.<br/>
 For example, you can turn Stone Bricks into Chiseled stone bricks and not just Stone, or turn it back to Stone.
