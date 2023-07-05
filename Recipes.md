@@ -1,6 +1,8 @@
 # Woodcutter
+You can now put wood, logs, and planks into the stonecutter.
+This allows for a conventient and vanilla-flavored process to craft wood
+blocks, in the same logic as stone blocks in terms of mild resource and time saving.
 ***
-You can put wood, logs, and planks into the stonecutter.
 
 ## Logs
  All Logs can be put into 
