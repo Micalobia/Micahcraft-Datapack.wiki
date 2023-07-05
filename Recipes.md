@@ -14,8 +14,18 @@ blocks, in the same logic as stone blocks in terms of mild resource and time sav
 - Stripped Logs
 - Boats
 - Sticks  
-NOTE: Stripping a log makes it impossible to unstrip, obviously. You will have to live with the guilt of what you did to that log forever.
-## 
+NOTE: Stripping a log makes it impossible to unstrip, obviously. You will have to live with the guilt of what you did to that log forever.  
+  
+## Wood
+  
+Wood types can make anything a log can, with the addition of Stripped Wood, Replacing the Stripped Log  
+   
+## Planks
+Planks are much less material dense, and therefore can only make a few things, such as  
+- sticks
+- slabs
+- stairs
+  
 # Stonecutter Variants
 Everything that goes into a stonecutter in vanilla can be crafted back into its base material.<br/>
 For example, you can turn Stone Bricks into Chiseled stone bricks and not just Stone, or turn it back to Stone.
