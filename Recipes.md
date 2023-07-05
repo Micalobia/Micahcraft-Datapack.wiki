@@ -6,14 +6,14 @@ blocks, in the same logic as stone blocks in terms of mild resource and time sav
 
 ## Logs
  All Logs can be put into the stone cutter to produce (include a cycling gif of all logs at the bottom)  
--Crafting tables
--Planks
--Slabs
--Stairs
--Trapdoors
--Stripped Logs
--Boats
--Sticks
+- Crafting tables
+- Planks
+- Slabs
+- Stairs
+- Trapdoors
+- Stripped Logs
+- Boats
+- Sticks
 NOTE: Stripping a log makes it impossible to unstrip, obviously. You will have to live with the guilt of what you did to that log forever.
 ## 
 # Stonecutter Variants
