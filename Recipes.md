@@ -5,15 +5,15 @@ blocks, in the same logic as stone blocks in terms of mild resource and time sav
 ***
 
 ## Logs
- All Logs and Stripped Logs can be put into the stone cutter to produce (include a cycling gif of all logs at the bottom)  
+ All Logs and Stripped Logs can be put into the stone cutter to produce: (include a cycling gif of all logs at the bottom)  
 - Crafting tables
-- Planks
-- Slabs
+- 4 Planks
+- 8 Slabs
 - Stairs
-- Trapdoors
+- 2 Trapdoors
 - Stripped Logs
 - Boats
-- Sticks  
+- 4 Sticks  
 NOTE: Stripping a log makes it impossible to unstrip, obviously. You will have to live with the guilt of what you did to that log forever.  
   
 ## Wood
@@ -21,11 +21,20 @@ NOTE: Stripping a log makes it impossible to unstrip, obviously. You will have t
 Wood types can make anything a log can, with the addition of Stripped Wood, Replacing the Stripped Log  
    
 ## Planks
-Planks are much less material dense, and therefore can only make a few things, such as  
-- sticks
-- slabs
-- stairs
+Planks are much less material dense, and therefore can only make a few things, such as:  
+- Sticks
+- 2 Slabs
+- Stairs
   
+## Bamboo
+Bamboo needs its own category, as its ratios are halved when compared to the other woods. this results in bamboo blocks being able to create:  
+- 2 Planks or its variant Mosaic Blocks
+- 4 Plank/Mosaic Slabs
+- 2 Plank/Mosaic Stairs
+- Bamboo Trapdoors
+- 4 Sticks
+- or Stripped Bamboo Blocks
+NOTE: While you were busy stripping that bamboo, we were busy making it able to craft into everything that a normal bamboo block can, so technically, you *can* re-strip bamboo thanks to the Breakdown Feature that will be touched on later in this wiki. (Link the word Breakdown to the wiki page regarding it.)
 # Stonecutter Variants
 Everything that goes into a stonecutter in vanilla can be crafted back into its base material.<br/>
 For example, you can turn Stone Bricks into Chiseled stone bricks and not just Stone, or turn it back to Stone.
