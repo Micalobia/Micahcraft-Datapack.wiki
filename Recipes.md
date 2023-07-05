@@ -1,11 +1,14 @@
 # Woodcutter
-You can now put wood, logs, and planks into the stonecutter.
-This allows for a conventient and vanilla-flavored process to craft wood
+You can now put wood, logs, and planks into the stonecutter.  
+This allows for a conventient and vanilla-flavored process to craft wood  
 blocks, in the same logic as stone blocks in terms of mild resource and time saving.
 ***
 
 ## Logs
- All Logs can be put into 
+ All Logs can be put into the stone cutter to produce (include a cycling gif of all logs)
+-Crafting tables
+-Planks
+-Slabs
 # Stonecutter Variants
 Everything that goes into a stonecutter in vanilla can be crafted back into its base material.<br/>
 For example, you can turn Stone Bricks into Chiseled stone bricks and not just Stone, or turn it back to Stone.
