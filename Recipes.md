@@ -1,5 +1,7 @@
 # Woodcutter
-You can put planks, logs, and wood into the stonecutter, which gets the following:
+***
+You can put wood, logs, and planks into the stonecutter.
+
 ## Logs
  All Logs can be put into 
 # Stonecutter Variants
@@ -44,3 +46,4 @@ A few recipes became shapeless so that you don't need a crafting table to make t
 - Enchanted Golden Apples can be crafted using Gold Blocks, before that recipe was removed
 - Soul Lanterns and Torches can be crafted by adding Soul Soil or Soul Sand to their regular variants
 - Bamboo Mosaic can be used as a plank
+***
