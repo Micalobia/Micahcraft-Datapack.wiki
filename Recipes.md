@@ -5,10 +5,17 @@ blocks, in the same logic as stone blocks in terms of mild resource and time sav
 ***
 
 ## Logs
- All Logs can be put into the stone cutter to produce (include a cycling gif of all logs)
+ All Logs can be put into the stone cutter to produce (include a cycling gif of all logs at the bottom)  
 -Crafting tables
 -Planks
 -Slabs
+-Stairs
+-Trapdoors
+-Stripped Logs
+-Boats
+-Sticks
+NOTE: Stripping a log makes it impossible to unstrip, obviously. You will have to live with the guilt of what you did to that log forever.
+## 
 # Stonecutter Variants
 Everything that goes into a stonecutter in vanilla can be crafted back into its base material.<br/>
 For example, you can turn Stone Bricks into Chiseled stone bricks and not just Stone, or turn it back to Stone.
