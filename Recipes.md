@@ -1,6 +1,6 @@
 # Woodcutter
 You can put planks, logs, and wood into the stonecutter, which gets the following:
-##Logs
+## Logs
  All Logs can be put into 
 # Stonecutter Variants
 Everything that goes into a stonecutter in vanilla can be crafted back into its base material.<br/>
