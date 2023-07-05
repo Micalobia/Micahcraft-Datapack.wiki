@@ -14,7 +14,7 @@ blocks, in the same logic as stone blocks in terms of mild resource and time sav
 - Stripped Logs
 - Boats
 - 4 Sticks  
-NOTE: Stripping a log makes it impossible to unstrip, obviously. You will have to live with the guilt of what you did to that log forever.  
+**NOTE**: Stripping a log makes it impossible to unstrip, obviously. You will have to live with the guilt of what you did to that log forever.  
   
 ## Wood
   
@@ -34,10 +34,15 @@ Bamboo needs its own category, as its ratios are halved when compared to the oth
 - Bamboo Trapdoors
 - 4 Sticks
 - or Stripped Bamboo Blocks  
-NOTE: While you were busy stripping that bamboo, we were busy making it able to craft into everything that a normal bamboo block can, so technically, you *can* re-strip bamboo thanks to the [Breakdown](https://github.com/Micalobia/Micahcraft-Datapack/wiki/Recipes#breakdowns) Feature that will be touched on later in this wiki.
+**NOTE**: While you were busy stripping that bamboo, we were busy making it able to craft into everything that a normal bamboo block can, so technically, you *can* re-strip bamboo thanks to the [Breakdown](https://github.com/Micalobia/Micahcraft-Datapack/wiki/Recipes#breakdowns) Feature that will be touched on later in this wiki.  
+  
+
 # Stonecutter Variants
-Everything that goes into a stonecutter in vanilla can be crafted back into its base material.<br/>
-For example, you can turn Stone Bricks into Chiseled stone bricks and not just Stone, or turn it back to Stone.
+
+The Variants feature allows for all blocks that feature a stair or slab version of itself to be made in the stone cutter.  
+This feature also allows for most blacks to be crafted into their orignial component, such as stone into stone bricks, and vice versa.  
+This does not include wood types.
+
 # Redstone Things and Minecarts
 There are additional recipes for dispensers, repeaters, and minecarts to make bulk crafting easier, and/or to skip steps that aren't necessary.
 # Dirt Paths
