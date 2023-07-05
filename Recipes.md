@@ -5,7 +5,7 @@ blocks, in the same logic as stone blocks in terms of mild resource and time sav
 ***
 
 ## Logs
- All Logs can be put into the stone cutter to produce (include a cycling gif of all logs at the bottom)  
+ All Logs and Stripped Logs can be put into the stone cutter to produce (include a cycling gif of all logs at the bottom)  
 - Crafting tables
 - Planks
 - Slabs
