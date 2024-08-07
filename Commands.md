@@ -1,37 +1,37 @@
 All commands added in the datapack are through the `/trigger` command
 
-### AFK
+### `AFK`
 Triggers your AFK status, which would normally trigger after 3 minutes naturally
 
-### Death Location
+### `Death Location`
 Shows you where you died last
 
-### HUD
+### `HUD`
 Toggles the HUD, see `Settings` if you want to configure it
 
-### NetherLocation
+### `NetherLocation`
 Does Nether coordinate math for you
 
-### ScanHorse
+### `ScanHorse`
 Shows you the jump height and block speed of the horse you're riding
 
-### Settings
+### `Settings`
 With an empty hand, gives you a Settings Book to configure a lot of things, like HUD theme.
 Only only player in the world can have the book, so be careful!
 
-### ShowDeaths
+### `ShowDeaths`
 Shows the death leaderboard
 
-### ShowPlaytime
+### `ShowPlaytime`
 Shows the playtime leaderboard, it's in hours
 
-### ShowXP
+### `ShowXP`
 Shows the experience leaderboard
 
 ## Creative Mode commands
 
-### Bind
+### `Bind`
 Adds Soulbound to what you're holding
 
-### Clear
+### `Clear`
 It's the same as `/clear`, but it won't clear Soulbound items
