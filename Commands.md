@@ -1,32 +1,37 @@
 All commands added in the datapack are through the `/trigger` command
 
-### SeeHelp
-Shows you a list of commands in-game
+### AFK
+Triggers your AFK status, which would normally trigger after 3 minutes naturally
 
-### SeeDeaths
-Toggles your ability to see other player's death counts
+### Death Location
+Shows you where you died last
 
-### SeeDeathLocation
-Will tell you the location of your last death
+### HUD
+Toggles the HUD, see `Settings` if you want to configure it
 
-### SeeXP
-Toggles your ability to see other player's XP levels
+### NetherLocation
+Does Nether coordinate math for you
 
-### SetSpawn
-Sets your spawnpoint where you are standing, without the need of a bed
+### ScanHorse
+Shows you the jump height and block speed of the horse you're riding
 
-### SeeHUD
-Will show you your coordinates and your saturation above your hotbar
-> This will cycle between Dark Text, Light Text, and Off
+### Settings
+With an empty hand, gives you a Settings Book to configure a lot of things, like HUD theme.
+Only only player in the world can have the book, so be careful!
 
-### SeeHorseJump
-Will show you the jump height of the horse closest to you, within 10 blocks
+### ShowDeaths
+Shows the death leaderboard
 
-### SeeHorseSpeed
-Will show you the block speed per second of the horse closest to you, within 10 blocks
+### ShowPlaytime
+Shows the playtime leaderboard, it's in hours
 
-### SeeNetherCoords
-Will do Nether coordinate math for you, either dividing or multiplying by 8, depending on your dimension
+### ShowXP
+Shows the experience leaderboard
 
-### SeePlaytime
-Toggles your ability to see other player's playtime, in hours
+## Creative Mode commands
+
+### Bind
+Adds Soulbound to what you're holding
+
+### Clear
+It's the same as `/clear`, but it won't clear Soulbound items
