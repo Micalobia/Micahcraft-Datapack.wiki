@@ -6,21 +6,33 @@ blocks, in the same logic as stone blocks in terms of mild resource and time sav
 
 
 ## Logs
- All Logs and Stripped Logs can be put into the stone cutter to produce: (include a cycling gif of all logs at the bottom)  
-- Crafting tables
+
+All Logs and Stripped Logs can be put into the stone cutter to produce: (include a cycling gif of all logs at the bottom)
+- 1 Crafting Table
+- 2 Fences
+- 1 Fence Gate
 - 4 Planks
 - 8 Slabs
-- Stairs
-- 2 Trapdoors
+- 4 Stairs
+- 1 Trapdoor
 - Stripped Logs
-- Boats
-- 4 Sticks  
-- 3 Ladders  
+- 8 Sticks
+- 3 Ladders
 **NOTE**: Stripping a log makes it impossible to unstrip, obviously. You will have to live with the guilt of what you did to that log forever.  
   
 ## Wood
   
-Wood types can make anything a log can, with the addition of Stripped Wood, Replacing the Stripped Log  
+All Wood types can be made into the same things as the logs, with some changes.
+- 3 Fences
+- 5 Planks
+- 10 Slabs
+- 5 Stairs
+- 2 Trapdoors
+- Stripped Wood
+- 10 Sticks
+- 4 Ladders
+- Boat
+
    
 ## Planks
 Planks are much less material dense, and therefore can only make a few things, such as:  
@@ -86,4 +98,5 @@ A few recipes became shapeless so that you don't need a crafting table to make t
 - Enchanted Golden Apples can be crafted using Gold Blocks, before that recipe was removed
 - Soul Lanterns and Torches can be crafted by adding Soul Soil or Soul Sand to their regular variants
 - Bamboo Mosaic can be used as a plank
+- Minecarts can be split back into a minecart and the block inside
 ***
