@@ -103,7 +103,7 @@ I've added a lot of custom enchantments because of 1.21, most of which are treas
 
 ### Spectre Shot
 - Max Level: `1`
-- Equipment: `Crossbow`
+- Equipment: `Crossbow/Bow`
 - Treasure: Pillager Outposts/Mansions
 - Exclusive: Piercing
 - When using Spectral Arrows, your arrows are modified heavily
