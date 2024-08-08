@@ -18,6 +18,7 @@ All Logs and Stripped Logs can be put into the stone cutter to produce: (include
 - Stripped Logs
 - 8 Sticks
 - 3 Ladders
+
 **NOTE**: Stripping a log makes it impossible to unstrip, obviously. You will have to live with the guilt of what you did to that log forever.  
   
 ## Wood
