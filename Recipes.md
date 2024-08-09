@@ -100,4 +100,5 @@ A few recipes became shapeless so that you don't need a crafting table to make t
 - Soul Lanterns and Torches can be crafted by adding Soul Soil or Soul Sand to their regular variants
 - Bamboo Mosaic can be used as a plank
 - Minecarts can be split back into a minecart and the block inside
+- Using a Smithing Table, you can combine an Ender Pearl, String, and an Arrow to create an Ender Arrow which functions as an enderpearl
 ***
