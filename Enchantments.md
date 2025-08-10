@@ -3,24 +3,57 @@ I've added a lot of custom enchantments because of 1.21, most of which are treas
 
 ## Regular Enchantments
 
-### Dwarven Runes
-- Max Level: `2`
-- Equipment: `Swords`
-- Treasure: Dungeons/Mineshafts/Strongholds
-- When you kill something, you get Haste II for `7.5` seconds per level
+### Soulbound
+- Max Level: `1`
+- Equipment: `Durability`
+- Treasure: Trading/Random
+- Exclusive: Vanishing
+- When you die, you don't drop the item
+
+### Experienced
+- Max Level: `1`
+- Equipment: `Tools/Weapons`
+- Treasure: Trading/Random Loot
+- Experience sources drop `20%` more
+
+### Glowing
+- Max Level: `1`
+- Equipment: `Helmets`
+- Non-treasure
+- Makes your helmet glow with light level `9`
 
 ### Ender Reach
 - Max Level: `3`
 - Equipment: `Chest/Elytra`
 - Treasure: End Cities
 - Exclusive: Curse of Tantalus
-- Increases your reach by `1.33` blocks per level, max `4` blocks
+- Increases your reach by `1.33` blocks per level, max `4` blocks\
 
 ### Evasion
 - Max Level: `4`
 - Equipment: `Legs`
 - Treasure: Trial Chambers
 - Gives you a `5%` dodge chance for any damage type per level, max `20%`
+
+### Fleeting
+- Max Level: `3`
+- Equipment: `Boots`
+- Non-treasure
+- Increases speed by `3.33%` per level, max `10%`
+
+### Satyr Step
+- Max Level: `2`
+- Equipment: `Boots`
+- Treasure: Nether Fortresses
+- Increases step size by `0.5` per level, `1` max
+- Affects crouching over ledges
+
+### Veinmining
+- Max Level: `1`
+- Equipment: `Mining Tool`
+- Treasure: Trading/Random Loot
+- Exclusive: Excavation, Quarry
+- Mines out a vein of ore, logs, etc
 
 ### Excavation
 - Max Level: `1`
@@ -29,29 +62,18 @@ I've added a lot of custom enchantments because of 1.21, most of which are treas
 - Exclusive: Veinmining
 - Mines in a 3x3, taking `33%` more durability doing so
 
-### Experienced
+### Quarry
 - Max Level: `1`
-- Equipment: `Tools/Weapons`
-- Treasure: Trading/Random Loot
-- Experience sources drop `20%` more
+- Equipment: `Pickaxes`
+- Treasure: Trading
+- Exclusive: Veinmining
+- Mines in a 3x3, taking `33%` more durability doing so
 
-### Fleeting
-- Max Level: `3`
-- Equipment: `Boots`
-- Non-treasure
-- Increases speed by `3.33%` per level, max `10%`
-
-### Germination
-- Max Level: `1`
-- Equipment: `Hoes`
-- Non-treasure
-- Replants a plant using the seeds it would've dropped
-
-### Glowing
-- Max Level: `1`
-- Equipment: `Helmets`
-- Non-treasure
-- Makes your helmet glow with light level `9`
+### Dwarven Runes
+- Max Level: `2`
+- Equipment: `Swords`
+- Treasure: Dungeons/Mineshafts/Strongholds
+- When you kill something, you get Haste II for `7.5` seconds per level
 
 ### Interrogate
 - Max Level: `3`
@@ -61,45 +83,11 @@ I've added a lot of custom enchantments because of 1.21, most of which are treas
 - Range: `8` blocks per level, `24` max
 - Time: `5` seconds per level, `15` max
 
-### Measuring
+### Storm Strike
 - Max Level: `1`
-- Equipment: `Carrot/Fungus on a Stick`
-- Treasure: Trading/Random Loot
-- Turns your stick into a measuring stick
-
-### Pyrotechnic
-- Max Level: `1`
-- Equipment: `Elytra`
-- Treasure: Trading
-- Makes you immune to firework damage. Use flashy boosters!
-
-### Quarry
-- Max Level: `1`
-- Equipment: `Pickaxes`
-- Treasure: Trading
-- Exclusive: Veinmining
-- Mines in a 3x3, taking `33%` more durability doing so
-
-### Satyr Step
-- Max Level: `2`
-- Equipment: `Boots`
-- Treasure: Nether Fortresses
-- Increases step size by `0.5` per level, `1` max
-- Affects crouching over ledges
-
-### Shatter Bolts
-- Max Level: `3`
-- Equipment: `Crossbow`
-- Treasure: Pillager Outposts/Mansions
-- Applies `1` second per level of a DOT that does `2` damage (`1 heart) per second
-- Stacks, once there's more than 4 seconds it "shatters" and does `8` damage at once, removing the DOT
-
-### Soulbound
-- Max Level: `1`
-- Equipment: `Durability`
-- Treasure: Trading/Random
-- Exclusive: Vanishing
-- When you die, you don't drop the item
+- Equipment: `Mace`
+- Non-treasure
+- When it is raining, summon lightning bolts on whatever you've hit
 
 ### Spectre Shot
 - Max Level: `1`
@@ -114,11 +102,13 @@ I've added a lot of custom enchantments because of 1.21, most of which are treas
 - - Do `50%` more damage to glowing targets
 - - Infinitely Pierces
 
-### Storm Strike
-- Max Level: `1`
-- Equipment: `Mace`
-- Non-treasure
-- When it is raining, summon lightning bolts on whatever you've hit
+### Shatter Bolts
+- Max Level: `3`
+- Equipment: `Crossbow`
+- Treasure: Pillager Outposts/Mansions
+- Applies `1` second per level of a DOT that does `2` damage (`1 heart) per second
+- Stacks, once there's more than 4 seconds it "shatters" and does `8` damage at once, removing the DOT
+
 
 ### Tension
 - Max Level: `5`
@@ -128,18 +118,29 @@ I've added a lot of custom enchantments because of 1.21, most of which are treas
 - `0.33` damage per level, `1.67` max
 - `20%` more velocity per level, `100%` max
 
+### Pyrotechnic
+- Max Level: `1`
+- Equipment: `Elytra`
+- Treasure: Trading
+- Makes you immune to firework damage. Use flashy boosters!
+
+### Germination
+- Max Level: `1`
+- Equipment: `Hoes`
+- Non-treasure
+- Replants a plant using the seeds it would've dropped
+
+### Measuring
+- Max Level: `1`
+- Equipment: `Carrot/Fungus on a Stick`
+- Treasure: Trading/Random Loot
+- Turns your stick into a measuring stick
+
 ### Unbreakable
 - Max Level: `1`
 - Equipment: `Flint and Steel, Shears, Carrot/Fungus on a Stick`
 - Treasure: Trading/Random Loot
 - Makes your tools unbreakable, works in dispensers
-
-### Veinmining
-- Max Level: `1`
-- Equipment: `Mining Tool`
-- Treasure: Trading/Random Loot
-- Exclusive: Excavation, Quarry
-- Mines out a vein of ore, logs, etc
 
 ## Curses
 
